@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpFakeApiServerr", "TcpFakeApiServerr\TcpFakeApiServerr.csproj", "{F2D0B286-6042-4E92-A535-2E3D33C89320}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientFakeApiTesttt", "ClientFakeApiTesttt\ClientFakeApiTesttt.csproj", "{D35FDAE9-440E-4D0F-9837-0CE58CF58A34}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2D0B286-6042-4E92-A535-2E3D33C89320}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2D0B286-6042-4E92-A535-2E3D33C89320}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2D0B286-6042-4E92-A535-2E3D33C89320}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2D0B286-6042-4E92-A535-2E3D33C89320}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D35FDAE9-440E-4D0F-9837-0CE58CF58A34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D35FDAE9-440E-4D0F-9837-0CE58CF58A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D35FDAE9-440E-4D0F-9837-0CE58CF58A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D35FDAE9-440E-4D0F-9837-0CE58CF58A34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

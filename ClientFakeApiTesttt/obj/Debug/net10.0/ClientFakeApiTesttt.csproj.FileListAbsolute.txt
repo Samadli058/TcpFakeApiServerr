@@ -1,0 +1,14 @@
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/bin/Debug/net10.0/ClientFakeApiTesttt
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/bin/Debug/net10.0/ClientFakeApiTesttt.deps.json
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/bin/Debug/net10.0/ClientFakeApiTesttt.runtimeconfig.json
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/bin/Debug/net10.0/ClientFakeApiTesttt.dll
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/bin/Debug/net10.0/ClientFakeApiTesttt.pdb
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.AssemblyInfoInputs.cache
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.AssemblyInfo.cs
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.csproj.CoreCompileInputs.cache
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.dll
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/refint/ClientFakeApiTesttt.dll
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.pdb
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ClientFakeApiTesttt.genruntimeconfig.cache
+/Users/samadli_666/RiderProjects/TcpFakeApiServerr/ClientFakeApiTesttt/obj/Debug/net10.0/ref/ClientFakeApiTesttt.dll
